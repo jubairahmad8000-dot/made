@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>দারস ড্যাশবোর্ড</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .navbar {
+      margin-bottom: 20px;
+    }
+    .dashboard {
+      padding: 20px;
+    }
+    .form-section {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- মেনুবার -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">দারস</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <!-- হোম -->
+          <li class="nav-item"><a class="nav-link" href="#">হোম</a></li>
+          <!-- নিবন্ধন -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">নিবন্ধন</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#form">ভর্তি ফরম</a></li>
+              <li><a class="dropdown-item" href="#">ছাত্রী তালিকা</a></li>
+            </ul>
+          </li>
+          <!-- লগইন -->
+          <li class="nav-item"><a class="nav-link" href="#">লগইন</a></li>
+          <!-- অ্যাডমিন -->
+          <li class="nav-item"><a class="nav-link" href="#">অ্যাডমিন প্যানেল</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ড্যাশবোর্ড -->
+  <div class="container dashboard">
+    <h2 class="mb-4">ছাত্রী নিবন্ধন ফরম</h2>
+    <div class="form-section" id="form">
+      <form>
+        <div class="mb-3">
+          <label class="form-label">নাম</label>
+          <input type="text" class="form-control" placeholder="ছাত্রীর নাম লিখুন">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">জন্মতারিখ</label>
+          <input type="date" class="form-control">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">ঠিকানা</label>
+          <input type="text" class="form-control" placeholder="ঠিকানা লিখুন">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">অভিভাবকের নাম</label>
+          <input type="text" class="form-control" placeholder="অভিভাবকের নাম লিখুন">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">মোবাইল নম্বর</label>
+          <input type="tel" class="form-control" placeholder="01XXXXXXXXX">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">ক্লাস নির্বাচন</label>
+          <select class="form-select">
+            <option>১ম শ্রেণি</option>
+            <option>২য় শ্রেণি</option>
+            <option>৩য় শ্রেণি</option>
+            <option>৪র্থ শ্রেণি</option>
+            <option>৫ম শ্রেণি</option>
+            <option>মিযান</option>
+            <option>নাহবেমির</option>
+            <option>কুদুরী</option>
+            <option>শরহে বেকায়া</option>
+            <option>হেদায়া</option>
+            <option>মেশকাত</option>
+            <option>দাওরা</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">নিবন্ধন করুন</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
